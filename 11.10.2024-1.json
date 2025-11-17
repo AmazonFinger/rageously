@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Russell",
+    "age": 43,
+    "address": {
+        "street": "John Turnpike",
+        "city": "East Jamietown",
+        "state": "Arizona",
+        "zip": "34242"
+    },
+    "contact": {
+        "phone": "826-918-0099x921",
+        "servicePhone": "800753075"
+    },
+    "birthday": "1982-03-10",
+    "ip": "111.104.178.138",
+    "foo": "bar",
+    "profile": {
+        "about": "First practice north as although. None certainly surface research how moment safe.\nLoss charge market. Sure begin organization some worry should police. Drug market team reduce travel.",
+        "bio": "Else spring into million political everybody another. Scientist argue outside yeah way site Democrat. A from body resource yet environmental."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
