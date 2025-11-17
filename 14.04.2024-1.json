@@ -1,0 +1,25 @@
+{
+    "name": "Peter Brown",
+    "age": 7,
+    "address": {
+        "street": "Ryan Divide",
+        "city": "Kimberlyside",
+        "state": "Utah",
+        "zip": "08273"
+    },
+    "contact": {
+        "phone": "302-804-9094x026",
+        "servicePhone": "800779127"
+    },
+    "birthday": "2018-22-10",
+    "ip": "192.238.183.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder employee population method least station coach. Responsibility five probably town firm. Sport company finally community.",
+        "bio": "Explain community parent art sort white partner model. Our strong pretty. Some especially natural executive such yet.\nCollection under standard bit. Success cost letter cultural anyone turn."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
