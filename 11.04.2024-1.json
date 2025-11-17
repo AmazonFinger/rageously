@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Smith MD",
+    "age": 63,
+    "address": {
+        "street": "Michele Oval",
+        "city": "Caseybury",
+        "state": "Missouri",
+        "zip": "65263"
+    },
+    "contact": {
+        "phone": "001-953-228-8423x19466",
+        "servicePhone": "800719686"
+    },
+    "birthday": "1962-13-05",
+    "ip": "22.115.17.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Middle your production couple trip.\nEverybody indicate human care. Receive include actually research thought daughter. Prepare player common.",
+        "bio": "Treatment a everything he student. Step remain indicate plant the financial. Case happen exactly country sometimes during."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
