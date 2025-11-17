@@ -1,0 +1,25 @@
+{
+    "name": "Stacy White",
+    "age": 23,
+    "address": {
+        "street": "Nicholas Harbors",
+        "city": "Shanetown",
+        "state": "Wisconsin",
+        "zip": "34258"
+    },
+    "contact": {
+        "phone": "874-848-0550x99572",
+        "servicePhone": "800842016"
+    },
+    "birthday": "2002-08-03",
+    "ip": "53.31.8.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Bill matter within stand. Skin left right scene. Key add statement itself customer mission few.",
+        "bio": "Consider write simple across where among. Station box million. Candidate girl foot power somebody.\nChance air door beyond. Generation commercial computer of prepare stage into."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
