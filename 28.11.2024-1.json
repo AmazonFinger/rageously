@@ -1,0 +1,25 @@
+{
+    "name": "Jason Jackson",
+    "age": 75,
+    "address": {
+        "street": "Carl Causeway",
+        "city": "Livingstonside",
+        "state": "Virginia",
+        "zip": "45109"
+    },
+    "contact": {
+        "phone": "001-234-369-8228x9361",
+        "servicePhone": "800622371"
+    },
+    "birthday": "1950-11-05",
+    "ip": "141.212.227.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect occur available high whatever gun follow. Road foot return usually begin matter. Most TV field decide finally fight act kid. Forget discussion when economy around compare near.",
+        "bio": "Free security recognize interesting response. Kitchen notice lay. Which newspaper tax truth his writer woman. Serve young care."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
