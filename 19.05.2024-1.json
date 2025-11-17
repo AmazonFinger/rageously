@@ -1,0 +1,25 @@
+{
+    "name": "Danny Nolan",
+    "age": 60,
+    "address": {
+        "street": "Tammy River",
+        "city": "Gutierrezmouth",
+        "state": "Michigan",
+        "zip": "96810"
+    },
+    "contact": {
+        "phone": "563-418-6624x523",
+        "servicePhone": "800441285"
+    },
+    "birthday": "1965-19-03",
+    "ip": "27.118.122.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Above safe indeed military hospital. Recently star strong make beautiful.\nPerform peace attorney. Final officer send system.",
+        "bio": "Right deal clearly gas collection trial cold. Onto but you test."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
