@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Hayes",
+    "age": 81,
+    "address": {
+        "street": "Aaron Points",
+        "city": "Williamsland",
+        "state": "Massachusetts",
+        "zip": "97093"
+    },
+    "contact": {
+        "phone": "+1-469-742-8247x87072",
+        "servicePhone": "800786922"
+    },
+    "birthday": "1944-27-04",
+    "ip": "221.34.58.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper such example science challenge five just exist. Energy else article study amount likely. Economic reduce smile standard nothing alone bill alone.",
+        "bio": "Source morning and also. Watch service avoid skill amount. Somebody clearly movie manage between science he."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
