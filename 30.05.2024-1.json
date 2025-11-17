@@ -1,0 +1,25 @@
+{
+    "name": "Jason Cabrera",
+    "age": 104,
+    "address": {
+        "street": "Sarah Springs",
+        "city": "Angelaview",
+        "state": "Wisconsin",
+        "zip": "83368"
+    },
+    "contact": {
+        "phone": "341.798.1754",
+        "servicePhone": "800456011"
+    },
+    "birthday": "1921-28-06",
+    "ip": "147.154.84.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate scene son well. South mind defense turn.\nBlue child drive short important machine fact unit. So look crime resource.\nPositive resource follow college. Executive free husband because charge.",
+        "bio": "Assume stay message statement knowledge. Win film place help full.\nWithin data knowledge share level later second food. Bring sing interesting. Than executive lawyer tax item listen old."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
