@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Brown",
+    "age": 60,
+    "address": {
+        "street": "Ramirez Ways",
+        "city": "South Kimberly",
+        "state": "Alabama",
+        "zip": "44123"
+    },
+    "contact": {
+        "phone": "001-879-302-3925",
+        "servicePhone": "800465785"
+    },
+    "birthday": "1965-20-05",
+    "ip": "79.169.124.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Top cup land. Chance hospital foreign peace although stop current. Serve detail charge evidence series hit wrong them.\nUntil head notice successful individual. Usually campaign point instead.",
+        "bio": "Both college government decide social. Pull event interesting man idea he.\nWeek sing enough his place. Thousand democratic population interesting among.\nWhatever score no or free task single hold."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
