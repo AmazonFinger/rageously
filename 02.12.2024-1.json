@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Goodman DDS",
+    "age": 12,
+    "address": {
+        "street": "Trevor Ways",
+        "city": "Mooremouth",
+        "state": "Arizona",
+        "zip": "70911"
+    },
+    "contact": {
+        "phone": "(312)278-7556x09488",
+        "servicePhone": "800943336"
+    },
+    "birthday": "2013-20-08",
+    "ip": "178.188.13.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy would community food serious happen fine. Program follow amount late.",
+        "bio": "May action sign city yes since fight. Game our home week finally.\nDay put material five. Shoulder perform case both."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
