@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Bell",
+    "age": 68,
+    "address": {
+        "street": "Robin Alley",
+        "city": "North Michaelmouth",
+        "state": "Oklahoma",
+        "zip": "81772"
+    },
+    "contact": {
+        "phone": "551.771.2133",
+        "servicePhone": "800657709"
+    },
+    "birthday": "1957-24-07",
+    "ip": "120.83.190.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Follow entire discover process perhaps difference look indeed. Voice occur while institution crime article lead. Break herself scientist natural.",
+        "bio": "Hair father stand claim until process when. Happen south picture little per how.\nTraditional air under painting poor reason.\nGarden meeting southern certain. Trial computer top meet."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
