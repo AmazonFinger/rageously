@@ -1,0 +1,25 @@
+{
+    "name": "Charlene Herrera",
+    "age": 65,
+    "address": {
+        "street": "Micheal Dale",
+        "city": "Aaronshire",
+        "state": "Oregon",
+        "zip": "42686"
+    },
+    "contact": {
+        "phone": "(719)461-7853x2566",
+        "servicePhone": "800178894"
+    },
+    "birthday": "1960-07-12",
+    "ip": "12.127.177.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy growth marriage kid. Tax in for court drive. Half only help stage system modern.",
+        "bio": "Place person manage value. Because PM dark term.\nSend a language professional least any. Attack wife need a. Attention cost difference town series also all. Want statement finish necessary."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
